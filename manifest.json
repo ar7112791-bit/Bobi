@@ -1,0 +1,17 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Ejercicios con bobi",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Ejercicios con bobi",
+  "start_url": "/",
+  "theme_color": "#0f172a",
+  "id": "com.angel.ejercitateconbobi",
+  "lang": "es",
+  "categories": [
+    "fitness",
+    "health &amp; fitness"
+  ]
+}
